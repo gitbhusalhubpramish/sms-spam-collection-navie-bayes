@@ -4,7 +4,7 @@ In this project I have applied Naive-Bayes form scratch in [Sms spam collection]
 
 <img src="visual.jpg"/>
 
-This is the output of the model - There's not a lot to show in this model. It's hard to visulize. Main thing here is the accuracy and prob distribution which is hard to show in a graph.
+This is the output of the model - There's not a lot to show in this model. It's hard to visulize. Main thing here is the accuracy and prob distribution which is hard to show in a graph. You can see the live preview through this [link](https://sms-spam-collection.prit.hackclub.app/)
 
 ## Small intro to Naive-Bayes
 
