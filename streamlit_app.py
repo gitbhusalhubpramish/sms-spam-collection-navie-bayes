@@ -5,7 +5,7 @@ from sklearn.metrics import accuracy_score
 import numpy as np
 import streamlit as st
 
-st.set_page_config(page_title="SMS Spam predictor")
+st.set_page_config(page_title="SMS Spam predictor", page_icon="dataset-cover.jpg")
 
 path = kagglehub.dataset_download("uciml/sms-spam-collection-dataset", path="spam.csv")
 
